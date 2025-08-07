@@ -1,0 +1,128 @@
+#quadrado1 {
+    width: 55px;
+    height: 55px;
+    background-color: rgb(36, 175, 43);
+    border-radius: 10px;
+    position: relative;
+    transform: translateX(-100vw);
+    animation: Esquerda 1s ease-out forwards;
+    animation-delay: 0s;
+  }
+  #quadrado2 {
+    width: 55px;
+    height: 55px;
+    background-color: rgb(36, 175, 43);
+    border-radius: 10px;
+    position: relative;
+    transform: translateX(-100vw);
+    animation: Esquerda 1s ease-out forwards;
+    animation-delay: 0.2s;
+  }
+  #quadrado3 {
+    width: 55px;
+    height: 55px;
+    background-color: rgb(36, 175, 43);
+    border-radius: 10px;
+    position: relative;
+    transform: translateX(-100vw);
+    animation: Esquerda 1s ease-out forwards;
+    animation-delay: 0.4s;
+  }
+  #quadrado4 {
+    width: 55px;
+    height: 55px;
+    background-color: rgb(36, 175, 43);
+    border-radius: 10px;
+    position: relative;
+    transform: translateX(-100vw);
+    animation: Esquerda 1s ease-out forwards;
+    animation-delay: 0.6s;
+  }
+  #quadrado5 {
+    width: 55px;
+    height: 55px;
+    background-color: rgb(36, 175, 43);
+    border-radius: 10px;
+    position: relative;
+    transform: translateX(-100vw);
+    animation: Esquerda 1s ease-out forwards;
+    animation-delay: 0.8s;
+  }
+  #quadrado6 {
+    width: 55px;
+    height: 55px;
+    background-color: rgb(36, 175, 43);
+    border-radius: 10px;
+    position: relative;
+    transform: translateX(-100vw);
+    animation: Esquerda 1s ease-out forwards;
+    animation-delay: 1s;
+  }
+  #quadrado7 {
+    width: 55px;
+    height: 55px;
+    background-color: rgb(36, 175, 43);
+    border-radius: 10px;
+    position: relative;
+    transform: translateX(-100vw);
+    animation: Esquerda 1s ease-out forwards;
+    animation-delay: 1.2s;
+  }
+  #quadrado8 {
+    width: 55px;
+    height: 55px;
+    background-color: rgb(36, 175, 43);
+    border-radius: 10px;
+    position: relative;
+    transform: translateX(-100vw);
+    animation: Esquerda 1s ease-out forwards;
+    animation-delay: 1.4s;
+  }
+  #quadrado9 {
+    width: 55px;
+    height: 55px;
+    background-color: rgb(36, 175, 43);
+    border-radius: 10px;
+    position: relative;
+    transform: translateY(-100vh);
+    animation: cima 1s ease-out forwards;
+    animation-delay: 1.6s;
+    left: 25%;
+  }
+  #bola{
+width: 55px;
+height: 55px;
+background-color: red;
+border-radius: 50px;
+position: relative;
+transform: translateX(100vw);
+animation: direita 1s ease-out forwards;
+animation-delay: 1.8s;
+  }
+  #div {
+    position: relative;
+    animation: Esquerda 1s ease-out forwards;
+  }
+  @keyframes Esquerda {
+    to {
+      transform: translateX(50%);
+    }
+  }
+  @keyframes direita {
+    to {
+      transform: translateX(50%);
+    }
+  }
+  @keyframes baixo {
+    to {
+      transform: translateY(50%);
+    }
+  }
+  @keyframes cima {
+    to {
+      transform: translateY(50%);
+
+    }
+  }
+  
+  
